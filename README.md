@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Senad%20Redzic&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20Architect%20%C2%B7%20Solution%20Architect&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Senad%20Redzic&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20Solution%20Architect&descAlignY=58&descSize=18" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9AC9&center=true&vCenter=true&width=620&lines=AI+Architect+%26+Solution+Architect;Enterprise+AI+for+manufacturing;LLM+applications+%26+AI+agents;From+prototype+to+production+in+the+enterprise" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9AC9&center=true&vCenter=true&width=620&lines=AI+Solution+Architect;Enterprise+AI+for+manufacturing;LLM+applications+%26+AI+agents;From+prototype+to+production+in+the+enterprise" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ### 🧠 About me
 
-I'm an **AI Architect & Solution Architect** designing AI solutions for industrial and manufacturing companies: not demos, but systems that run inside real enterprise environments.
+I'm an **AI Solution Architect** designing AI solutions for industrial and manufacturing companies: not demos, but systems that run inside real enterprise environments.
 
 - 🏭 **AI for manufacturing:** bringing machine learning and LLMs to industrial processes, data and operations
 - 🤖 **LLM applications & agents:** agentic workflows, text classification and knowledge tools built on OpenAI and Azure OpenAI
