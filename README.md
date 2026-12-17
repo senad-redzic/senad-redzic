@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/Location-Germany-2c5364?style=flat-square" />
   <img src="https://img.shields.io/badge/Focus-Enterprise%20AI-2c5364?style=flat-square" />
   <img src="https://img.shields.io/badge/Industry-Manufacturing-2c5364?style=flat-square" />
+  <img src="https://img.shields.io/badge/Deployment-AWS%20%7C%20Azure%20%7C%20On--Prem-2c5364?style=flat-square" />
 </p>
 
 ---
@@ -19,8 +20,8 @@ I'm an **AI Architect & Solution Architect** designing AI solutions for industri
 - 🏭 **AI for manufacturing:** bringing machine learning and LLMs to industrial processes, data and operations
 - 🤖 **LLM applications & agents:** agentic workflows, text classification and knowledge tools built on OpenAI and Azure OpenAI
 - 📊 **Evaluation first:** measuring model quality on real datasets before anything reaches production
-- 🏗️ **Solution architecture:** end-to-end AI solutions that fit existing enterprise systems, data, security and compliance requirements
-- 🏢 **Enterprise-ready delivery:** secure cloud deployment, infrastructure as code and CI/CD in regulated environments
+- 🏗️ **Solution architecture:** end-to-end AI solutions on AWS, Azure or on-premise, fitting existing enterprise systems, data, security and compliance requirements
+- 🏢 **Enterprise-ready delivery:** secure cloud, hybrid and on-prem deployment, infrastructure as code and CI/CD in regulated environments
 
 ### 🛠️ Tech stack
 
@@ -32,10 +33,12 @@ I'm an **AI Architect & Solution Architect** designing AI solutions for industri
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
-**Cloud & MLOps**
+**Cloud, On-Prem & MLOps**
 
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![On-Premise](https://img.shields.io/badge/On--Premise-37474F?style=for-the-badge&logo=linux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
